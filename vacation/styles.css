@@ -1,0 +1,272 @@
+/*body*/
+body {
+    font-family: 'Instrument Sans', sans-serif;
+    margin: 0;
+}
+
+/*header and span*/
+header {
+    font-family: 'Bodoni Moda', serif;
+    background-color: #79305a;
+    padding: 1rem 10px;
+    text-align: center;
+}
+
+header span {
+    color: #e0bbd2 ;
+    font-size: 1.6rem;
+    font-weight: 900;
+ }  
+
+span {
+    font-family: 'Bodoni Moda', serif;
+    font-weight: 800;
+}
+/*Headings and p*/
+h1, h2, h3, span {
+    font-family: 'Bodoni Moda', serif;
+    color: #572649;
+}
+
+p {
+    font-family: 'Instrument Sans', sans-serif;
+    padding: 0 5%;
+    color: #8e3563;
+}
+/*Nav*/
+/*small screen start*/
+@media only screen and (max-width: 600px) {
+    nav ul {
+        margin: 0;
+        padding: 0;
+        flex-direction: column;
+    }
+
+    nav a {
+        display: block;
+        text-align: center;
+        padding: .8rem;
+        color:#cf91b5;
+        text-decoration: none;
+        border-bottom: solid .2px #a3386c;
+        border-radius: 8px;
+        margin: .3rem;
+    }
+
+    nav .active a{
+        background-color:#572649;
+        color:#e0bbd2;
+        background-image: linear-gradient(to bottom,#e0bbd2, #572649);
+    }
+    nav ul {
+    display: flex;
+}
+}
+/*small screen ends*/
+/*large screen starts*/
+@media only screen and (min-width: 601px) {
+    nav ul {
+        flex-direction: row;
+    }
+    nav {
+    width: 100%;
+        background-color: #572649;
+    
+}
+
+nav ul {
+    margin: 0;
+    padding: 0 2px;
+    list-style-type: none;
+    justify-content: center;
+    display: flex;  
+}
+
+nav a {
+    display: block;
+    padding: .8rem .8rem;
+    text-decoration: none;
+    color: #e0bbd2;
+    font-weight: 500;
+}
+
+nav li.active a {
+    font-size: 14px;
+    background-color: #bf6b99;
+    color: #e0bbd2;
+}
+
+nav li a:hover {
+    color: #fff;
+}
+}
+/*large screen end*/
+/*main*/
+main {
+    padding: 1rem 10px;
+}
+main h1 {
+    font-family: 'Bodoni Moda', serif;
+    font-weight: 800;
+    padding: 0 5%;
+}
+
+main h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-weight: 700;
+    padding: 0 5%;
+}
+main.home h1 {
+    text-align: center;
+}
+
+main.home img {
+    display: block;
+    margin: 0 auto;
+}
+main p a {
+    color: #572649;
+    font-weight: 600;
+    text-decoration: none;
+}
+main p a:hover {
+    color: #8e3563;
+}
+main.package h1{
+    text-align: center;
+}
+main.package img{
+    display: block;
+    margin: 0 auto;
+    padding: 0 5%;
+    background-color:#e0bbd2;
+    border: 1px solid #cf91b5;
+    padding: 1rem;
+    border-radius: 8px;
+
+}
+main.package figcaption{
+    padding: 0 5%;
+    color: #79305a;
+    text-align: center;
+}
+main.package p{
+    box-sizing: border-box;
+    width: 60%;
+    background-color:#cf91b5;
+    border: 1px solid #a3386c;
+    padding: 1rem;
+    border-radius: 8px;
+    margin: 1rem 0 1rem 20%;
+    color: #8e3563;
+
+}
+main.package h2 {
+    text-align: center;
+}
+main.form p{
+    text-align: left;
+    margin-left: 0;
+    padding-left: 0;
+    
+}
+/* Gallery */
+main.gallery {
+    padding: 0 5%;
+    text-align: center;
+}
+
+div.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px 20px;
+    justify-content: center;
+}
+
+div.gallery figure {
+    margin: 0;
+    flex: 0 1 30%;
+}
+
+div.gallery figcaption {
+    text-align: center;
+    font-size: 1rem;
+    color: #a3386c;
+}
+
+div.gallery img {
+    width: 98%;
+    height: auto;
+    border-radius: 5px;
+}
+
+div.gallery img:hover {
+    box-shadow: 0px 0px 10px #572649;
+}
+div.gallery figure {
+    margin: 0;
+    flex: 0 1 30%;
+    border: 1px solid #cf91b5;
+    border-radius: 8px;
+    padding: 1rem;
+}
+/* Travel Package Request Form */
+
+main.form {
+    padding: 0 5%;
+}
+
+.form fieldset {
+    text-align: left;
+    margin-bottom: .25rem;
+}
+
+.form label {
+    display: block;
+    margin-bottom: .25rem;
+}
+
+.form legend {
+    color: #a3386c;
+    font-size: .8rem;
+}
+.form textarea {
+    width: 300px;
+    height: 150px;
+}
+/* Form Fields */
+.form label,
+.form select,
+.form [type=text],
+.form [type=tel],
+.form [type=email],
+.form textarea {
+    display: block;
+}
+
+.form select,
+.form [type=text],
+.form [type=tel],
+.form [type=email],
+.form textarea {
+    display: block;
+    width: 300px;
+    padding: .2rem;
+    border: 1px solid #a3386c;
+    background-color: #e0bbd2;
+    border-radius: .3rem;
+    margin-bottom: 1rem;
+    color: #222;
+    font-family: "Instrument Sans", sans-serif;
+    font-weight: 400;
+}
+
+/* Submit Button */
+.form [type=submit] {
+    background-color: #a3386c;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    color: #fff;
+    margin: 1rem 0 0;
+}

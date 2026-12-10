@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Alexandra Gaspard">
+    <meta name="name" content="Alexandra Gaspard">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="styles.css">
+    <title>Contact Us</title>
+
+    <!--Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <span>BUDGET VACATION</span>
+    </header>
+    <!--Start Nav-->
+    <nav>
+        <ul>
+            <li><a href="index.html">Welcome</a></li>
+            <li><a href="destination.html">Gallery</a></li>
+            <li><a href="video.html">Media</a></li>
+            <li><a href="trips.html">Packages</a></li>
+            <li class="active"><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+    <!--Main Page Contents-->
+    <main class="form">
+        <h1>Travel Package request form</h1>
+        <form method="get" action="thanks.html">
+            <fieldset>
+                <legend>Contact Information</legend>
+                <label>Name:<input type="text" name="fname" required> </label>
+                <label>Email Address:<input type="email" id="email" name="email" required> </label>
+                <label>Phone Number:<input type="tel" name="phone" required placeholder="555-555-5555"> </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Traveler Type</legend>
+                <p>What type of traveler are you and which package are you interested in?</p>
+
+                <label> <input type="radio" name="travelerType" value="solo" required> Solo</label>
+                <label><input type="radio" name="travelerType" value="couple">Couple</label>
+                <label><input type="radio" name="travelerType" value="family">Family</label>
+
+                <label>Package
+                    <select name="package">
+                        <option value="">Please Select</option>
+                        <option value="14.5">China</option>
+                        <option value="16.3">Thailand</option>
+                        <option value="grande">Brazil</option>
+                    </select>
+                </label>
+            </fieldset>
+            <label>Please leave any comments here
+                <textarea name="Comments"></textarea>
+            </label>
+            <input type="submit" value="On to new Adventures">
+
+        </form>
+    </main>
+<!--Footer starts here-->
+    <footer>
+        <p>&copy; 2026 &bull; Alexandra Gaspard &bull; Web Essentials</p>
+    </footer>
+
+</body>
+
+
+
+</html>
